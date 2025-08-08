@@ -1,0 +1,20 @@
+
+
+interface Props {
+  color: string;
+  componentName: string;
+}
+
+
+export const Window = ({ color, componentName }: Props) => {
+  return (
+    <div className="border-2 border-black">
+      <div>
+        <h1 className="capitalize text-xl">profile</h1>
+        <div>
+          <span className="size-10 border-l-2 border-l-black"></span>
+        </div>
+      </div>
+    </div>
+  )
+}

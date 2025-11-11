@@ -68,6 +68,23 @@ export const skills = [
 
 export const projects = [
   {
+    name: "dualingo",
+    description:
+      "humble duolingo clown",
+    technologies: ["Next.Js", "tRPC", "PostgreSQL"],
+    images: [
+      "/duolingo/1.png",
+      "/duolingo/2.png",
+      "/duolingo/3.png",
+      "/duolingo/4.png",
+      "/duolingo/5.png",
+      "/duolingo/6.png",
+      "/duolingo/7.png",
+    ],
+    live: "https://funroad-rho.vercel.app/"
+  },
+ 
+  {
     name: "funroad",
     description:
       "Funroad is a CMS platform built to manage and sell digital products with simplicity and power. Perfect for creators and online businesses.",
